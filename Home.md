@@ -31,7 +31,7 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 | [Debug Features](Debug-Features) | Debug mode toggle and flag viewer |
 | [Political Movement Weights](Political-Movement-Weights) | Framework for deconflicting custom ideology movement weights |
 | [Political Party Names](Political-Party-Names) | Framework for deconflicting custom political party names |
-| [UI Extensions](GUI-Extension Framework) | Framework for integrating extensions to the basegame UI |
+| [UI Extensions](UI-Extensions) | Framework for integrating extensions to the basegame UI |
 | [Custom Sidebar Buttons](Custom-Sidebar-Buttons) | Framework for adding custom buttons to the sidebar |
 | [Additional Event Windows](Additional-Event-Windows) | Custom event windows for modders |
 | [Additional Journal Widgets](Additional-Journal-Widgets) | Injectable journal entry widgets for modders |
