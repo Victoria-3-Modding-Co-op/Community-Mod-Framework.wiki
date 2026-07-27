@@ -1,4 +1,4 @@
-![banner.png](docs/images/banner.png)
+![banner.png](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/main/docs/images/banner.png)
 
 The Community Mod Framework for Victoria 3 aims to support compatibility between different mods and provides features to improve the modding experience.
 
