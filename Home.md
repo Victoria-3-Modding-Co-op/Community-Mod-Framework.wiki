@@ -10,7 +10,6 @@ This Framework is designed to be invisible to the player when not in use and doe
 https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128
 
 ### Setting Dependency
-
 To set this mod as a dependency to your own mod, you will need to add this to your `metadata.json` file:
 ```
   "relationships" : [
@@ -23,4 +22,12 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
     }
   ]
 ```
-**Also remember to add the mod to your required items on your own mods steam page.**
+*Also remember to add the mod to your required items on your own mods steam page.*
+
+## Features
+| Feature | Description |
+|---------|-------------|
+| [Mod Detection Triggers](Mod-Detection-Triggers) | Shared triggers for detecting mods |
+
+## Contributors
+- TODO
