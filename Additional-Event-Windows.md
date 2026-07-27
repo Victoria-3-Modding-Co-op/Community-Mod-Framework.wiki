@@ -1,51 +1,58 @@
-## Alternative Event Windows
-
+## Overview
 Modded event windows are available and can be used by passing this in your event:
 ```
 gui_window = <event_window_key>
 ```
-### Available Event Windows
+Any needed scopes are called using:
+```
+left_icon = <saved_scope>
+center_icon = <saved_scope>
+right_icon = <saved_scope>
+```
+
+## Available Event Windows
 
 Character Windows:
-- [event_window_1char_adventure](docs/images/event_windows/event_window_1char_adventure.png)
-- [event_window_2char_adventure](docs/images/event_windows/event_window_2char_adventure.png)
-- [event_window_2char_duel](docs/images/event_windows/event_window_2char_duel.png)
-- [event_window_highlander](docs/images/event_windows/event_window_highlander.png)
-- [event_window_3char_selection](docs/images/event_windows/event_window_3char_selection.png)
+- [event_window_1char_adventure](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_1char_adventure.png)
+- [event_window_2char_adventure](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_2char_adventure.png)
+- [event_window_2char_duel](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_2char_duel.png)
+- [event_window_highlander](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_highlander.png)
+- [event_window_3char_selection](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_3char_selection.png)
 
 Superevent Windows:
-- [event_window_superevent_newspaper](docs/images/event_windows/event_window_superevent_newspaper.png)
-- [event_window_superevent_newspaper_full](docs/images/event_windows/event_window_superevent_newspaper_full.png)
-- [event_window_superevent_classic](docs/images/event_windows/event_window_superevent_classic.png)
-- [event_window_superevent_classic_full](docs/images/event_windows/event_window_superevent_classic_full.png)
-- [event_window_superevent_modern](docs/images/event_windows/event_window_superevent_modern.png)
-- [event_window_superevent_modern_full](docs/images/event_windows/event_window_superevent_modern_full.png)
-- [event_window_superevent_crisis](docs/images/event_windows/event_window_superevent_crisis.png)
+- [event_window_superevent_newspaper](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_newspaper.png)
+- [event_window_superevent_newspaper_full](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_newspaper_full.png)
+- [event_window_superevent_classic](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_classic.png)
+- [event_window_superevent_classic_full](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_classic_full.png)
+- [event_window_superevent_modern](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_modern.png)
+- [event_window_superevent_modern_full](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_modern_full.png)
+- [event_window_superevent_crisis](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_superevent_crisis.png)
 
 Widescreen Windows:
-- [event_window_widescreen_classic](docs/images/event_windows/event_window_widescreen_classic.png)
-- [event_window_widescreen_newspaper](docs/images/event_windows/event_window_widescreen_newspaper.png)
+- [event_window_widescreen_classic](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_widescreen_classic.png)
+- [event_window_widescreen_newspaper](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_widescreen_newspaper.png)
 
 Ethics Style Window:
-- [event_window_ethics](docs/images/event_windows/event_window_ethics.png)
+- [event_window_ethics](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_ethics.png)
+
 
 Paper Style Window:
-- [com_event_window_letter_simple](docs/images/event_windows/com_event_window_letter_simple.png)
-- [com_event_window_letter_image](docs/images/event_windows/com_event_window_letter_image.png)
-- [com_event_window_letter_paper](docs/images/event_windows/com_event_window_letter_paper.png) (Default View)
-- [com_event_window_letter_paper](docs/images/event_windows/com_event_window_letter_paper_transcribed.png) (Transcribed View)
-- [com_event_window_telegram](docs/images/event_windows/com_event_window_telegram.png)
-- [com_event_window_newspaper](docs/images/event_windows/com_event_window_newspaper.png)
+- [com_event_window_letter_simple](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/com_event_window_letter_simple.png)
+- [com_event_window_letter_image](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/com_event_window_letter_image.png)
+- [com_event_window_letter_paper](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/com_event_window_letter_paper.png) (Default View)
+- [com_event_window_letter_paper](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/com_event_window_letter_paper_transcribed.png) (Transcribed View)
+- [com_event_window_telegram](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/com_event_window_telegram.png)
+- [com_event_window_newspaper](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/com_event_window_newspaper.png)
 
 Europa Universalis V Style Windows:
-- [event_window_europa_classic](docs/images/event_windows/event_window_europa_variants.png)
-- [event_window_europa_1_char](docs/images/event_windows/event_window_europa_variants.png)
-- [event_window_europa_2_char](docs/images/event_windows/event_window_europa_variants.png)
+- [event_window_europa_classic](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_europa_variants.png)
+- [event_window_europa_1_char](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_europa_variants.png)
+- [event_window_europa_2_char](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/event_windows/event_window_europa_variants.png)
 
 Event Window Fix for Image Proportions Distortion
 - [event_window_com_fixed_image_size] (docs/event_windows/event_window_com_fixed_image_size.png)
 
-### Usage Notes
+## Usage Notes
 - For ease of use, any modded windows with characters will expect a character scope for the arguments `left_icon = scope:some_character`, `right_icon = scope:some_character` and `center_icon = scope:some_character` if the event has three characters. Just like the vanilla events do.
 - `event_window_duel` also has an optional progress bar that will display below the flavor text
   - This is activated by setting the variable com_event_window_2char_duel_var
