@@ -1,0 +1,1 @@
+For naming, you need to include loc keys to avoid load-up error. These can be blank and overwritten by your own mod.
