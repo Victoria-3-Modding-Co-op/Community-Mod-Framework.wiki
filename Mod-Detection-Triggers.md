@@ -26,10 +26,10 @@ REPLACE_OR_CREATE:YOURMODNAME_is_active_trigger = {
 
 If everything was done correctly, CMF will return your trigger as false when your mod is not loaded, and true when it is loaded.
 
-**Resources:**
-Post by 1230James about why using this form of scripted trigger is less convoluted for everyone: https://discord.com/channels/827163966551621662/827163966828183557/1234653102939049984
-Guide for file loading behaviors: https://vic3.paradoxwikis.com/Mod_compatibility#File_loading_order
-Dev Diary explaining database entry modes: https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-164-marvelous-modding-monday.1868975/
+## Resources:
+- Post by 1230James about why using this form of scripted trigger is less convoluted for everyone: https://discord.com/channels/827163966551621662/827163966828183557/1234653102939049984
+- Guide for file loading behaviors: https://vic3.paradoxwikis.com/Mod_compatibility#File_loading_order
+- Dev Diary explaining database entry modes: https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-164-marvelous-modding-monday.1868975/
 
 ## Currently Participating
 
