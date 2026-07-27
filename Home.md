@@ -4,10 +4,12 @@ The Community Mod Framework for Victoria 3 aims to support compatibility between
 
 This Framework is designed to be invisible to the player when not in use and does not modify gameplay or balance.
 
-## Steam Page
+## Getting Started
+
+### Steam Page
 https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128
 
-## Setting Dependency
+### Setting Dependency
 
 To set this mod as a dependency to your own mod, you will need to add this to your `metadata.json` file:
 ```
