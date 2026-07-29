@@ -1,7 +1,7 @@
 # Progress bar styling guide
 With this part of the Community Mod Framework, journal entry progress bars can be given styling to show 'drift' and target values.
 
-These styles are entirely optional and do not replace base game or previous CMF progress bar styles. They can also be used with [situations](SITUATIONS.md).
+These styles are entirely optional and do not replace base game or previous CMF progress bar styles. They can also be used with both the [International Situations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Situations) and [International Organizations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Organizations) Frameworks.
 
 Most of the complexity is masked behind tailored and documented scripted effects.
 A full list of them can be found below in the [script docs](#script-docs).
@@ -73,7 +73,7 @@ The progress bar can be given visual level indicators, similar to the levels of 
 ## Example progress bar setup
 There is an example journal entry which was used for testing in the Community Mod Framework.
 
-[This journal entry can be found here.](/common/journal_entries/com_progress_in_style.txt)
+[This journal entry can be found here.](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/common/journal_entries/com_progress_in_style.txt)
 
 Use the effect `add_journal_entry = { type = je_com_progress_in_style }` to activate the entry
 
