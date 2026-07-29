@@ -1,10 +1,12 @@
 ## Sidebar Button
 
-Screenshot: [Example](docs/images/example_sidebar_01.png)
+Screenshot: ![Example](raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/example_sidebar_01.png)
 
 How to add a new button to the sidebar.
 
-First create an ideology in the `common/ideologies/` folder (See [example_button.txt](common/ideologies/example_button.txt)).
+First create an ideology in the `common/ideologies/` folder.
+![example_button.txt](raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/common/ideologies/example_button.txt))
+
 The icon set on the ideology is the icon shown on your button.
 **Important here is that this ideology is never triggered or shown!**
 
