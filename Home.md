@@ -29,6 +29,7 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 |---------|-------------|
 | [Mod Detection Triggers](Mod-Detection-Triggers) | Shared triggers for detecting mods |
 | [Debug Features](Debug-Features) | Debug mode toggle and flag viewer |
+| [Modding Effects](Modding-Effects) | Scripted effects for quality of life while modding |
 | [Political Movement Weights](Political-Movement-Weights) | Framework for deconflicting custom ideology movement weights |
 | [Political Party Names](Political-Party-Names) | Framework for deconflicting custom political party names |
 | [UI Extensions](UI-Extensions) | Framework for integrating extensions to the basegame UI |
@@ -37,14 +38,15 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 | [Additional Journal Widgets](Additional-Journal-Widgets) | Injectable journal entry widgets for modders |
 | [Additional Modifier Icons](Additional-Modifier-Icons) | Custom timed modifier icons for modders |
 | [Particle Effects and Shaders](Particle-Effects-and-Shaders) | Custom particle effects and shaders for modders |
-| [International Situations and Organizations](International-Situations-and-Organizations) | Frameworks providing support for CK3-style Situations and EU5-style IOs |
+| [International Situations](International-Situations) | UI & Journal framework providing support for CK3-style Situations/Struggles |
+| [International Organizations](International-Organizations) | UI & Journal framework providing support for EU5-style IOs |
 | [Character Animations and Environment](Character-Animations-and-Environment) | Frameworks for custom character animations, camera angles, and evironments.
 | [Variable Error Supression](Variable-Error-Supression) | Scripted effect for suppressing unset/unused variable and flag errors |
 | [Float Arrays](Float-Arrays) | Indexed storage using scripted variables |
 | [Custom Mod Keybinds](Custom-Mod-Keybinds) | Framework for unifying custom keybinds for mods |
 | [on_action Blockers](on_action-Blockers) | Allows for blocking certain on_actions via variables |
 | [Weekly Event Framework](Weekly-Event-Framework) | Allows for firing scripted events via a weekly pulse |
-| [Universal Names Compatibility](Universal-Names-Compatibility) | sets up seamless compatibility with FUN's Universal Names mod |
+| [Universal Names Compatibility](Universal-Names-Compatibility) | Sets up seamless compatibility with FUN's Universal Names mod |
 
 ## Links
 - [Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128)
