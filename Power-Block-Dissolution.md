@@ -2,5 +2,6 @@ Dissolves/disbands the specified power bloc. One of the few times `can_lead_powe
 
 ## Effects
 `com_disband_power_bloc`
+
 **Parameters**:
 - `power_bloc` - Scope pointing to the power bloc to shatter
