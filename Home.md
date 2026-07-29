@@ -35,6 +35,7 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 | [UI Extensions](UI-Extensions) | Framework for integrating extensions to the basegame UI |
 | [Custom Sidebar Buttons](Custom-Sidebar-Buttons) | Framework for adding custom buttons to the sidebar |
 | [Additional Event Windows](Additional-Event-Windows) | Custom event windows for modders |
+| [Stylized Journal Progress Bars](Stylized-Journal-Progress-Bars) | Feature to add styling to progress bars to show drift and target values |
 | [Additional Journal Widgets](Additional-Journal-Widgets) | Injectable journal entry widgets for modders |
 | [Additional Modifier Icons](Additional-Modifier-Icons) | Custom timed modifier icons for modders |
 | [Particle Effects and Shaders](Particle-Effects-and-Shaders) | Custom particle effects and shaders for modders |
