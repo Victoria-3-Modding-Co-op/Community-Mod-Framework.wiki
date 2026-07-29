@@ -5,6 +5,3 @@ These frameworks take advantage of the injectable journal entry widgets to provi
 
 ## International Situations Framework
 todo
-
-## International Organizations Framework
-todo
