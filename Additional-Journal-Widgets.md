@@ -23,7 +23,7 @@ widget = {
 ## DLC Icon
 - **Injection Name:** `com_journal_entry_dlc_icon`
 - **Recommended Anchor:** `custom_widget_container_7`
-- **Screenshots:** [DLC icon](images/journal_entries/example_dlc_icon.png)
+- **Screenshots:** [DLC icon](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/example_dlc_icon.png)
 
 To add DLC/Mod information to a journal entry, CMF offers the scripted effect `add_com_dlc_icon`.
 
@@ -52,7 +52,7 @@ je_some_journal = {
 ## Characters with Opinions
 - **Injection Name:** `com_journal_entry_characters`
 - **Recommended Anchor:** `custom_widget_container_1`
-- **Screenshots:** [Single Character with Opinion](images/journal_entries/example_journal_entry_character_01.png), [Multiple Characters without Opinions](images/journal_entries/example_journal_entry_character_02.png)
+- **Screenshots:** [Single Character with Opinion](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/example_journal_entry_character_01.png), [Multiple Characters without Opinions](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/example_journal_entry_character_02.png)
 
 To add one or more characters to a journal entry you need
 to add them to a variable list called `com_journal_characters` in
@@ -91,7 +91,7 @@ set_variable = {
     value = flag:gui_character_opinion_example
 }
 ```
-The text behind `flag:` is a localization key (See [com_gui_l_english.yml](../localization/english/com_gui_l_english.yml)).
+The text behind `flag:` is a localization key (See [com_gui_l_english.yml](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/localization/english/com_gui_l_english.yml)).
 
 **NOTE: Only one opinion can be set on a character at a time. So if you are using a character in multiple journal entries be aware of this.**
 
@@ -104,7 +104,7 @@ This causes the journal modifiers to wrap in lines of 5. Now, up to 15 modifiers
 ## Progress Bar Styling
 - **Injection Name:** `com_journal_entry_progress_bars`
 - **Required Anchor:** `com_custom_widget_container_scripted_progress_bars` (This may change in the future)
-- **Screenshots:** [Example drifting progress bar](images/journal_entries/example_progress_bars.png)
+- **Screenshots:** [Example drifting progress bar](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/example_progress_bars.png)
 
 Scripted progress bars can be styled with a color, a drift effect, and a target marker, all dynamically settable and unsettable. For more details, see the [progress bar documentation](PROGRESS_BARS.md)
 
@@ -136,7 +136,7 @@ Situations were inspired by [EU5](https://forum.paradoxplaza.com/forum/developer
 ## Building
 - **Injection Name:** `com_journal_entry_building`
 - **Recommended Anchor:** `custom_widget_container_1`
-- **Screenshots:** [Example](images/journal_entries/example_building.png)
+- **Screenshots:** [Example](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/example_building.png)
 
 To add a building you will need to set the building scope to a journal entry variable called `com_journal_entry_building` in the immediate block of a journal entry.
 
@@ -171,7 +171,7 @@ je_example_entry = {
 ## Company
 - **Injection Name:** `com_journal_entry_company`
 - **Recommended Anchor:** `custom_widget_container_2`
-- **Screenshots:** [Example](images/journal_entries/example_company.png)
+- **Screenshots:** [Example](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/example_company.png)
 
 To add a company you will need to set the company scope to a journal entry variable called `com_journal_entry_company` in the immediate block of a journal entry.
 
@@ -213,8 +213,8 @@ je_example_entry = {
 `/gui/com_journal_injects/com_shared_widgets.gui`
 
 ### Available as Widgets & Types:
-- `com_journal_modifiers_container`- [Screenshot](/docs/images/journal_entries/type_com_journal_modifiers_container.png)
-- `com_journal_scripted_buttons` - [Screenshot](/docs/images/journal_entries/type_com_journal_scripted_buttons.png)
+- `com_journal_modifiers_container`- [Screenshot](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/type_com_journal_modifiers_container.png)
+- `com_journal_scripted_buttons` - [Screenshot](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/blob/main/docs/images/journal_entries/type_com_journal_scripted_buttons.png)
 - `com_journal_reason_text` - Contains blocks for visibility, text, and background
 - `com_journal_involved_countries`- Contains block for element header
 - `com_journal_involved_countries_tiny_flags`- Contains block for element header with tiny flags
@@ -225,7 +225,7 @@ je_example_entry = {
 ## International Organizations Framework
 `/gui/com_journal_injects/interorg_widgets.gui`
 
-See [International Organizations](docs/INTERNATIONAL_ORGANIZATIONS.md) for usage notes.
+See [International Organizations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Organizations) for usage notes.
 ### Available as Widgets:
 - `widget_com_international_organization_base`
 - `widget_com_supranational_organization`
@@ -242,7 +242,7 @@ See [International Organizations](docs/INTERNATIONAL_ORGANIZATIONS.md) for usage
 ## International Situations Framework
 `/gui/com_journal_injects/situation_widgets.gui`
 
-See [International Situations](docs/INTERNATIONAL_SITUATIONS.md) for usage notes.
+See [International Situations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Situations) for usage notes.
 ### Available Widgets:
 - `widget_com_international_situation`
 - `widget_com_international_situation_illustration`
