@@ -49,6 +49,12 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 | [Weekly Event Framework](Weekly-Event-Framework) | Allows for firing scripted events via a weekly pulse |
 | [Universal Names Compatibility](Universal-Names-Compatibility) | Sets up seamless compatibility with FUN's Universal Names mod |
 
+## Community Mod Toolbox
+| Tool | Description |
+|---------|-------------|
+| [Graphical Assets](https://github.com/Victoria-3-Modding-Co-op/Graphical-Assets) | Shared collection of templates and other graphical assets |
+| [Flag Designer](https://github.com/kaiser-chris/pdx-flag-builder) | Tool to build flags for Victoria 3 and Europa Universalis 5. |
+
 ## Links
 - [Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128)
 - [GitHub Repositoty](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework)
