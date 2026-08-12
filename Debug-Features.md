@@ -13,4 +13,4 @@ Just use the console command listed below to open the flag viewer.
 Just use the console command listed below to open the script container manager.
 - Console command: `com_container`
 
-<img width="1203" height="729" alt="image" src="https://github.com/user-attachments/assets/325211a8-8bfc-4342-8e67-3a341a179ba8" />
+<img alt="container manager screenshot" src="https://github.com/user-attachments/assets/325211a8-8bfc-4342-8e67-3a341a179ba8" />
