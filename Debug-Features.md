@@ -8,3 +8,9 @@ Just use the console command listed below to open the flag viewer.
 - Console command: `com_flag`
 
 ![example_com_flag_viewer.png](https://raw.githubusercontent.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/refs/heads/main/docs/images/example_com_flag_viewer.png)
+
+## Container Manager
+Just use the console command listed below to open the script container manager.
+- Console command: `com_container`
+
+<img width="1203" height="729" alt="image" src="https://github.com/user-attachments/assets/325211a8-8bfc-4342-8e67-3a341a179ba8" />
