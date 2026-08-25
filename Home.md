@@ -41,7 +41,7 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 | [Particle Effects and Shaders](Particle-Effects-and-Shaders) | Custom particle effects and shaders for modders |
 | [International Situations](International-Situations) | UI & Journal framework providing support for CK3-style Situations/Struggles |
 | [International Organizations](International-Organizations) | UI & Journal framework providing support for EU5-style IOs |
-| [Character Animations and Environment](Character-Animations-and-Environment) | Frameworks for custom character animations, camera angles, and evironments.
+| [Character Background, Animations and Environment](Character-Background,-Animations-and-Environment) | Frameworks for custom character animations, camera angles, and evironments.
 | [Variable Error Supression](Variable-Error-Supression) | Scripted effect for suppressing unset/unused variable and flag errors |
 | [Float Arrays](Float-Arrays) | Indexed storage using scripted variables |
 | [Custom Mod Keybinds](Custom-Mod-Keybinds) | Framework for unifying custom keybinds for mods |
