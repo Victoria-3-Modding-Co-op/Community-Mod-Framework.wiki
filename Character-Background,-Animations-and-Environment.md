@@ -20,6 +20,7 @@ set_com_character_background = {
     background = character_background_gate_char_role_arcanist
 }
 ```
+There can only be one character background. When the effect is run again it will overwrite the previous background.
 ### VFX
 You can also add custom VFX elements to your background. This **only** works with custom backgrounds!
 This is done with the `add_com_character_background_vfx` effect which is also run in the character scope:
@@ -28,6 +29,7 @@ add_com_character_background_vfx = {
     vfx = vfx_entity_ui_bg_char_ruler_smoke
 }
 ```
+There can be an unlimited amount of VFX set on the character since in the background its a list.
 
 ## Character Animations and Environment
 
