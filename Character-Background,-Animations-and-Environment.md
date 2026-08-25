@@ -10,7 +10,7 @@ character_background_gate_char_role_arcanist = {
     character_ideology = no
 }
 ```
-The name in localization needs to be the same as the ideology key:
+The name in localization needs to be the same as the ideology key. Alternatively you can simply not do any localization at all.
 ```
  character_background_gate_char_role_arcanist: "character_background_gate_char_role_arcanist"
 ```
