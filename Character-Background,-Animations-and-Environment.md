@@ -1,3 +1,34 @@
+## Character Panel Background and VFX
+### Background
+To change a characters background image in the character panel you will first need to create a self referencing ideology with the image you want as the background set as the icon:
+```
+character_background_gate_char_role_arcanist = {
+    icon = gfx/interface/character_backgrounds/gate_char_role_arcanist.dds
+
+    priority = 0
+
+    character_ideology = no
+}
+```
+The name in localization needs to be the same as the ideology key:
+```
+ character_background_gate_char_role_arcanist: "character_background_gate_char_role_arcanist"
+```
+and finally you can use the `set_com_character_background` effect in the character scope to set the background:
+```
+set_com_character_background = {
+    background = character_background_gate_char_role_arcanist
+}
+```
+### VFX
+You can also add custom VFX elements to your background. This **only** works with custom backgrounds!
+This is done with the `add_com_character_background_vfx` effect which is also run in the character scope:
+```
+add_com_character_background_vfx = {
+    vfx = vfx_entity_ui_bg_char_ruler_smoke
+}
+```
+
 ## Character Animations and Environment
 
 To change a characters animation,
