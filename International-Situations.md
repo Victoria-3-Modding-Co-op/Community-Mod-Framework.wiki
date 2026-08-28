@@ -264,8 +264,9 @@ Removes all variables for a specific phase progress group.
 - `index` the number of the group; expects an integer from 1 thru 4
 
 ### Effect: `com_hide_indexed_situation_phase_progress_details_effect`
-Removes com_situation_group_$index$_next_phase_progress_var, which is used by the UI to hide and show the progress element for that index number. This effect can be reversed by running any of the other effects that update com_situation_group_$index$_next_phase_progress_var.
-**WARNING this effect assumes you have already set all other variables via com_set_indexed_situation_phase_progress_details_effect first!**
+Removes `com_situation_group_$index$_next_phase_progress_var` which is used by the UI to hide and show the progress element for that index number. This effect can be reversed by running any of the other effects that update `com_situation_group_$index$_next_phase_progress_var`.
+
+**WARNING this effect assumes you have already set all other variables via `com_set_indexed_situation_phase_progress_details_effect` first!**
 
 **Parameters:**
 - `index` the number of the group; expects an integer from 1 thru 4
