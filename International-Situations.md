@@ -89,6 +89,7 @@ This is a rectangular element inspired by the situations UI from EU5. This is ac
 Usage is as follows:
 - `com_situation_illustration_var` expects a saved `ig_trait:` scope from which it will pull it's background. See `/common/interest_group_traits/com_situation_illustrations.txt` for some pre-made traits with working backgrounds.
 - The start date of the struggle can be displayed on the upper right of the illustration box. This is activated by setting both `com_situation_start_month_var` and `com_situation_start_year_var` on the journal scope. `com_situation_start_month_var` expects a flag variable while `com_situation_start_year_var` expects an integer value. Both must be set for this element to appear. The effects `com_situation_start_date_today_effect` and `com_set_situation_start_date_effect` are provided to streamline this process.
+
 **Note: We recommend that your custom illustration be at 520x200 resolution**
 
 #### Situation Phase Information
@@ -147,9 +148,10 @@ The following effects and triggers are available to use for managing journals wi
 * [com_set_situation_outcome_name_effect](#effect-com_set_situation_outcome_name_effect)
 * [com_set_situation_outcome_texture_effect](#effect-com_set_situation_outcome_texture_effect)
 * [com_set_situation_outcome_details_effect](#effect-com_set_situation_outcome_details_effect)
-* [com_set_indexed_stiuation_phase_progress_details_effect](#effect-com_set_indexed_stiuation_phase_progress_details_effect)
+* [com_set_indexed_situation_phase_progress_details_effect](#effect-com_set_indexed_situation_phase_progress_details_effect)
 * [com_update_indexed_situation_phase_progress_effect](#effect-com_update_indexed_situation_phase_progress_effect)
-* [com_remove_indexed_stiuation_phase_progress_details_effect](#effect-com_remove_indexed_stiuation_phase_progress_details_effect)
+* [com_remove_indexed_situation_phase_progress_details_effect](#effect-com_remove_indexed_situation_phase_progress_details_effect)
+* [com_hide_indexed_situation_phase_progress_details_effect](#com-hide-indexed-situation-phase-progress-details-effect)
 
 ## Details
 
@@ -225,7 +227,7 @@ Sets both the header and texture for a situation outcome
 - `name` a flag containing the header name
 - `texture` the key of an IG trait
 
-### Effect: `com_set_indexed_stiuation_phase_progress_details_effect`
+### Effect: `com_set_indexed_situation_phase_progress_details_effect`
 Sets **all variables** for a specific phase progress group.
 > Note: This effect will fail with an error if a non-int or out of range index value is provided
 
@@ -237,7 +239,7 @@ Sets **all variables** for a specific phase progress group.
 - `max_value` the maximum displayed value of the progress bar; expects a numerical value
 - `min_value` the minimum displayed value of the progress bar; expects a numerical value
 
-### Effect: `com_update_indexed_stiuation_phase_flags_effect`
+### Effect: `com_update_indexed_situation_phase_flags_effect`
 Sets the **flag variables** for a specific phase progress group. This effect *does not* set any of the other required variables.
 > Note: This effect will fail with an error if a non-int or out of range index value is provided
 
@@ -254,9 +256,16 @@ Updates the progress bar value for a specific phase progress group.
 - `index` the number of the group; expects an integer from 1 thru 4
 - `progress_value` the current value of the progress bar; expects a numerical value
 
-### Effect: `com_remove_indexed_stiuation_phase_progress_details_effect`
+### Effect: `com_remove_indexed_situation_phase_progress_details_effect`
 Removes all variables for a specific phase progress group.
 > Note: This effect will fail with an error if a non-int or out of range index value is provided
+
+**Parameters:**
+- `index` the number of the group; expects an integer from 1 thru 4
+
+### Effect: `com_hide_indexed_situation_phase_progress_details_effect`
+Removes com_situation_group_$index$_next_phase_progress_var, which is used by the UI to hide and show the progress element for that index number. This effect can be reversed by running any of the other effects that update com_situation_group_$index$_next_phase_progress_var.
+**WARNING this effect assumes you have already set all other variables via com_set_indexed_situation_phase_progress_details_effect first!**
 
 **Parameters:**
 - `index` the number of the group; expects an integer from 1 thru 4
