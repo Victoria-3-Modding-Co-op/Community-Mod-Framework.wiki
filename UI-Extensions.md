@@ -108,6 +108,7 @@ Variables:
 - `com_hide_complete_triggers` to the hide the completion triggers/effects
 - `com_hide_fail_triggers` to the hide the failure triggers/effects
 - `com_hide_timeout` to the hide the timeout triggers/effects
+- `com_hide_progress_conditions` to hide the progress conditions block added with 1.15
 
 Usage:
 
