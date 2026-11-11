@@ -43,7 +43,7 @@ To set this mod as a dependency to your own mod, you will need to add this to yo
 | [International Organizations](International-Organizations) | UI & Journal framework providing support for EU5-style IOs |
 | [Character Background, Animations and Environment](Character-Background,-Animations-and-Environment) | Frameworks for custom character animations, camera angles, and evironments.
 | [Variable Error Supression](Variable-Error-Supression) | Scripted effect for suppressing unset/unused variable and flag errors |
-| [Float Arrays](Float-Arrays) | Indexed storage using scripted variables |
+| [Custom Error Deer Icons](Custom-Error-Deer-Icon) | Framework for customizing the icon displayed in the error deer widget
 | [Custom Mod Keybinds](Custom-Mod-Keybinds) | Framework for unifying custom keybinds for mods |
 | [on_action Blockers](on_action-Blockers) | Allows for blocking certain on_actions via variables |
 | [Weekly Event Framework](Weekly-Event-Framework) | Allows for firing scripted events via a weekly pulse |
