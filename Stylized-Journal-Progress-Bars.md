@@ -1,7 +1,7 @@
 # Progress bar styling guide
 With this part of the Community Mod Framework, journal entry progress bars can be given styling to show 'drift' and target values.
 
-These styles are entirely optional and do not replace base game or previous CMF progress bar styles. They can also be used with both the [International Situations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Situations) and [International Organizations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Organizations) Frameworks.
+These styles are entirely optional and do not replace base game progress bar styles. They can also be used with both the [International Situations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Situations) and [International Organizations](https://github.com/Victoria-3-Modding-Co-op/Community-Mod-Framework/wiki/International-Organizations) Frameworks.
 
 Most of the complexity is masked behind tailored and documented scripted effects.
 A full list of them can be found below in the [script docs](#script-docs).
@@ -51,7 +51,7 @@ All effects and triggers and lists from the [script docs](#script-docs) can be u
 
 For other effects and triggers, use the wrappers [run_in_com_progress_bar_scope](#effect-run_in_com_progress_bar_scope) and [test_in_com_progress_bar_scope](#trigger-test_in_com_progress_bar_scope).
 
-For example, to set a custom icon, you can use the following format:
+For example, to set a custom marker icon, you can use the following format:
 ```
 run_in_com_progress_bar_scope = {
   progress_bar = <progress_bar_id>
@@ -66,6 +66,8 @@ The target script value can be set to match the current value, replicating base 
 
 ### Colors and icons
 The progress bar and the drift style can be given one of five colors, `default`/`blue`, `bad`/`red`, `green`, `gold`, and `white`, or made blank with `transparent`. 
+
+The target can use the base game marker, the journal's icon, a custom icon, a gold bar, or a colored bar with one of the above colors. Icons on the left and right side can also be defined, independently, and the bar automatically resizes to fit.
 
 ## Progress bar levels
 The progress bar can be given visual level indicators, similar to the levels of legitimacy, liberty desire, or power bloc cohesion. The number of levels is dynamically changeable, and additionally the highlighting effect for the current level can be set or removed.
@@ -94,7 +96,10 @@ These are following effects and triggers available to use for styling progress b
 * [set_com_progress_bar_drift](#effect-set_com_progress_bar_drift)
 * [remove_com_progress_bar_drift](#effect-remove_com_progress_bar_drift)
 * [set_com_progress_bar_target](#effect-set_com_progress_bar_target)
+* [set_com_progress_bar_target_icon](#effect-set_com_progress_bar_target_icon)
 * [remove_com_progress_bar_target](#effect-remove_com_progress_bar_target)
+* [set_com_progress_bar_side_icon](#effect-set_com_progress_bar_side_icon)
+* [remove_com_progress_bar_side_icon](#effect-remove_com_progress_bar_side_icon)
 * [set_com_progress_bar_levels](#effect-set_com_progress_bar_levels)
 * [remove_com_progress_bar_levels](#effect-remove_com_progress_bar_levels)
 * [set_com_progress_bar_level_highlight](#effect-set_com_progress_bar_level_highlight)
@@ -220,19 +225,40 @@ Removes the drift style of the progress bar
 - `progress_bar` localization key identifier of progress bar
 
 ### Effect: `set_com_progress_bar_target`
-Sets the target style of the progress bar. The custom icon uses the an ideology, so custom ideologies can be defined to use any desired image or icon.
-To set a custom icon, set the custom ideology in '**scope:com_$progress_bar$**'
+Sets the target style of the progress bar. For custom icons also use `set_com_progress_bar_target_icon`.
 
 **Parameters:**
 - `progress_bar` localization key identifier of progress bar
 - `target_type` = icon type for target value, valid values are `custom_icon`, `journal_icon`, `gold_marker`, `gold_bar`, and `"color"_line`, where "color" is any of the valid colors
 - `target_value` = a 0-1 script value key which sets the position of the target
 
+### Effect: `set_com_progress_bar_target_icon`
+Sets a custom icon as the target of the progress bar. The custom icon uses an ideology, so custom ideologies can be defined to use any desired image or icon.
+
+**Parameters:**
+- `progress_bar` localization key identifier of progress bar
+- `target_icon` = icon key
+
 ### Effect: `remove_com_progress_bar_target`
 Removes the target style of the progress bar
 
 **Parameters:**
 - `progress_bar` localization key identifier of progress bar
+
+### Effect: `set_com_progress_bar_side_icon`
+Sets an icon on the side of of the progress bar
+
+**Parameters:**
+- `progress_bar` = localization key of progress bar
+- `icon` = icon name as flag which points to a dummy ideology
+- `side` = 'left' or 'right'
+
+### Effect: `remove_com_progress_bar_side_icon`
+Unsets an icon on the side of of the progress bar
+
+**Parameters:**
+- `progress_bar` = localization key of progress bar
+- `side` = which icon to remove 'left' or 'right'
 
 ### Effect: `set_com_progress_bar_levels`
 Sets the number of levels of the progress bar. This also sets that many dividers minus one. All levels are evenly spaced.
